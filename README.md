@@ -38,12 +38,10 @@ I'm a third-year CS student at IIT Ropar. Most of what I build lives on the back
 
 ### Activity
 
-<sub>Snake animation of <a href="https://github.com/torvalds">Linus Torvalds' public contributions</a>; streak stats below are mine.</sub>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/codex-blip/codex-blip/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/codex-blip/codex-blip/output/github-snake.svg" />
-  <img src="https://raw.githubusercontent.com/codex-blip/codex-blip/output/github-snake-dark.svg" width="100%" alt="Linus Torvalds' public contribution graph being eaten by a snake" />
+  <img src="https://raw.githubusercontent.com/codex-blip/codex-blip/output/github-snake-dark.svg" width="100%" alt="contribution graph being eaten by a snake" />
 </picture>
 
 <img src="https://streak-stats.demolab.com/?user=codex-blip&background=0D1117&border=30363D&stroke=30363D&ring=3FB950&fire=3FB950&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=8B949E&sideLabels=8B949E&dates=6E7681&border_radius=10&card_width=880" width="100%" alt="contribution streak" />
